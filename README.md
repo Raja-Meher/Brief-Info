@@ -34,6 +34,6 @@ unchanged
 <h2>Steps to upload
 
 1. git init
-2. git add `<filename> / git add .`
+2. git add `<filename>/ git add .`
 3. git commit -m "message"
-4.
+4. git push origin main 				// for upload in github
