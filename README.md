@@ -53,7 +53,9 @@ git reset HEAD~1
 
 case-3 => commited changes  (many commits)
 
-git reset <>
+git reset `<hash code>`
+
+git reset --hard
 
 <hr>
 
